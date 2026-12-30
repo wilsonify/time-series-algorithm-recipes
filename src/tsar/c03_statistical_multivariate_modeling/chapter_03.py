@@ -245,7 +245,7 @@ var_model_fit = var_model.fit()
 # make prediction on validation
 pred = var_model_fit.forecast(var_model_fit.endog,
 steps=len(valid_data))
-pred
+print(pred)
 
 # %%
 ##converting predictions to dataframe
@@ -253,7 +253,7 @@ pred1 = pd.DataFrame(index=range(0,len(pred)),columns=[cols])
 for j in range(0,13):
     for i in range(0, len(pred1)):
         pred1.iloc[i][j] = pred[i][j]
-pred1
+print(pred1)
 
 # %%
 ##check rmse

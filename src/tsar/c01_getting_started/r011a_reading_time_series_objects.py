@@ -13,8 +13,7 @@ def load_airpassenger_data(csv_path: str|StringIO) -> pd.DataFrame:
     return pd.read_csv(
         filepath_or_buffer=csv_path,
         parse_dates=['Month'],
-        index_col='Month',
-        date_parser=pd.to_datetime
+        index_col='Month'
     )
 
 
